@@ -1,0 +1,5 @@
+# API 代理到 Netlify Function
+/api/*  /.netlify/functions/:splat  200
+
+# SPA 路由回退（Vue Router history 模式）
+/*  /index.html  200
